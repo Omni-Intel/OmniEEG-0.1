@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omnieeg"
+version = "0.1.0"
+description = "OmniEEG: A scalp EEG foundation model with Brain_Atlas shared source-space encoding"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Omni-Intel" }]
+keywords = ["eeg", "foundation-model", "bci", "neuroscience", "pytorch", "brain-decoding"]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "License :: Other/Proprietary License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.1",
+    "safetensors>=0.4",
+    "huggingface_hub>=0.23",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+mne = ["mne>=1.6"]
+modelscope = ["modelscope>=1.15"]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://github.com/Omni-Intel/OmniEEG-0.1"
+Repository = "https://github.com/Omni-Intel/OmniEEG-0.1"
+Weights = "https://huggingface.co/omni-intel/OmniEEG-0.1"
+Issues = "https://github.com/Omni-Intel/OmniEEG-0.1/issues"
+
+[tool.setuptools.packages.find]
+include = ["omnieeg*"]
+
+[tool.setuptools.package-data]
+omnieeg = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
