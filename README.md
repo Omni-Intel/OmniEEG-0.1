@@ -2,6 +2,7 @@
 
 **Train the most powerful brain foundation model. Build an open BCI ecosystem together.**
 
+[![Project Page](https://img.shields.io/badge/Project%20Page-omni--intel.cn-0ea5e9?style=flat-square)](https://omni-intel.cn/omnieeg-0.1)
 [![Hugging Face Weights](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-OmniEEG--0.1-ffcc4d?style=flat-square)](https://huggingface.co/omni-intel/OmniEEG-0.1)
 [![ModelScope Weights](https://img.shields.io/badge/ModelScope-OmniEEG--0.1-624aff?style=flat-square)](https://modelscope.ai/models/omni-intel/OmniEEG-0.1)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey?style=flat-square)](LICENSE)
@@ -11,9 +12,16 @@
 
 ## Model Overview
 
-| Model | Parameters | Layers | Hidden Size | Sampling Rate |
-| :--- | :---: | :---: | :---: | :---: |
-| [`OmniEEG-0.1`](https://huggingface.co/omni-intel/OmniEEG-0.1) | 282M | 22 | 1024 | 200 Hz |
+| Model Name | Parameters |
+| :--- | ---: |
+| **OmniEEG-0.1-Nano** | 1M |
+| **OmniEEG-0.1-Tiny** | 6M |
+| **OmniEEG-0.1-Small** | 16M |
+| **OmniEEG-0.1-Medium** | 37M |
+| **OmniEEG-0.1-Base** | 84M |
+| [**OmniEEG-0.1-Large**](https://huggingface.co/omni-intel/OmniEEG-0.1) *(Released)* | 282M |
+
+> This release provides **OmniEEG-0.1-Large** (`omni-intel/OmniEEG-0.1`): 22 layers, hidden size `1024`, sampling rate `200 Hz`.
 
 ## Installation
 

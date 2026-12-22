@@ -33,7 +33,7 @@ modelscope = ["modelscope>=1.15"]
 dev = ["pytest>=8.0"]
 
 [project.urls]
-Homepage = "https://github.com/Omni-Intel/OmniEEG-0.1"
+Homepage = "https://omni-intel.cn/omnieeg-0.1"
 Repository = "https://github.com/Omni-Intel/OmniEEG-0.1"
 Weights = "https://huggingface.co/omni-intel/OmniEEG-0.1"
 Issues = "https://github.com/Omni-Intel/OmniEEG-0.1/issues"
